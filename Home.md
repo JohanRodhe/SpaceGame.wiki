@@ -1,3 +1,3 @@
 Welcome to the SpaceGame wiki!
 
-![]([[https://github.com/JohanRodhe/SpaceGame/game1.png|alt=game]])
+[[https://github.com/JohanRodhe/SpaceGame/blob/master/game1.png|alt=game]]
